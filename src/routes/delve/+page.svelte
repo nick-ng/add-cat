@@ -93,9 +93,9 @@
 	<table class="delverows mt-1">
 		<thead>
 			<tr>
-				<th class="border border-solid border-gray-500" colspan="5">Starting</th><th
+				<th class="border border-solid border-gray-500" colspan="4">Starting</th><th
 					class="border border-solid border-gray-500"
-					colspan="5">End</th
+					colspan="4">End</th
 				><th class="" colspan="2">
 					<button
 						class="w-full mb-0.5 ml-0.5 border-white"
