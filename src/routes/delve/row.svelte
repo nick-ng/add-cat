@@ -61,19 +61,6 @@
 		}
 	/>
 </td>
-<td class="border border-solid border-gray-500">
-	<input
-		class="px-1 text-right w-24"
-		type="number"
-		bind:value={
-			() => rowData.startingFossilTabC,
-			(newValue) => {
-				rowData.startingFossilTabC = newValue;
-				timeoutId = handleChange(rowData, timeoutId);
-			}
-		}
-	/>
-</td>
 <td class="border border-solid border-gray-500 text-center">
 	{#if rowData.startingTimestampMs < 0}
 		<button
@@ -138,19 +125,6 @@
 			() => rowData.endingDepth,
 			(newValue) => {
 				rowData.endingDepth = newValue;
-				timeoutId = handleChange(rowData, timeoutId);
-			}
-		}
-	/>
-</td>
-<td class="border border-solid border-gray-500">
-	<input
-		class="px-1 text-right w-24"
-		type="number"
-		bind:value={
-			() => rowData.endingFossilTabC,
-			(newValue) => {
-				rowData.endingFossilTabC = newValue;
 				timeoutId = handleChange(rowData, timeoutId);
 			}
 		}

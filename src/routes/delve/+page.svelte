@@ -128,12 +128,10 @@
 				<th class="text-right border border-solid border-gray-500 px-1">Sulphite</th>
 				<th class="text-right border border-solid border-gray-500 px-1">Azurite</th>
 				<th class="text-right border border-solid border-gray-500 px-1">Depth</th>
-				<th class="text-right border border-solid border-gray-500 px-1">Fossil Tab</th>
 				<th class="text-center border border-solid border-gray-500 px-1">Time</th>
 				<th class="text-right border border-solid border-gray-500 px-1">Sulphite</th>
 				<th class="text-right border border-solid border-gray-500 px-1">Azurite</th>
 				<th class="text-right border border-solid border-gray-500 px-1">Depth</th>
-				<th class="text-right border border-solid border-gray-500 px-1">Fossil Tab</th>
 				<th class="text-center border border-solid border-gray-500 px-1">Time</th>
 				<th class="border border-solid border-gray-500 px-1">Goal</th>
 				<th class="text-right border border-solid border-gray-500 px-1">Azu/c</th>
